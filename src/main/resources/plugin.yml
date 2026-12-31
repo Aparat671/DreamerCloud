@@ -1,0 +1,11 @@
+name: DreamerCloud
+version: 1.0
+main: ru.wave.DreamerCloudPlugin
+api-version: '1.20'
+commands:
+  dreamercloud:
+    description: Выдача свитка «Облако мечтателя»
+    permission: dreamercloud.use
+permissions:
+  dreamercloud.use:
+    default: op
